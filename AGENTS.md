@@ -1,4 +1,4 @@
-# AGENTS.md — mountpoint
+# AGENTS.md — SigmaOS-mountpoint
 
 ## Build & Test
 

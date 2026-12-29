@@ -1,4 +1,4 @@
-# SigmaOS-mountpoint
+# SigmaOS-SigmaOS-mountpoint
 
 Check whether a directory or file is a mountpoint — a faithful Rust port of
 util-linux 2.41.3 `mountpoint(1)`.
