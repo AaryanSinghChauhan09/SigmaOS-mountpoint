@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-SigmaOS-mountpoint
+# STATUS — SigmaOS-mountpoint
 
 - **Status**: Implemented (Beta)
 - **Upstream**: util-linux 2.41.3 `sys-utils/mountpoint.c` port
