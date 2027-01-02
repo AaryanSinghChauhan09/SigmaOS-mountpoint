@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-mountpoint — CLI entry point (util-linux mountpoint.c port).
 
