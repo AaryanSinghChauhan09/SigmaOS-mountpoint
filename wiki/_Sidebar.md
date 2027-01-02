@@ -1,6 +1,7 @@
 ## SigmaOS-mountpoint
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-mountpoint — Development Plan
 - [mountpoint_Wiki](mountpoint_Wiki.md) — SigmaOS-mountpoint Component Wiki
 
 ## Fleet
